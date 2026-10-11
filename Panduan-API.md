@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Panduan API</h1>
-<p>Spesifikasi lengkap ada pada <strong><code>contract_api.yaml</code></strong> (OpenAPI 3.0.3). Buka di <a href="https://editor.swagger.io/">Swagger Editor</a>. Setiap domain memiliki 12–13 endpoint (total 105 endpoint).</p>
+<p>Spesifikasi lengkap ada pada <strong><code>contract_api.yaml</code></strong> (OpenAPI 3.0.3). Buka di <a href="https://editor.swagger.io/">Swagger Editor</a>. Setiap domain memiliki 13 endpoint.</p>
 <h2>Pola endpoint</h2>
 
 Fungsi | Method | Path
@@ -15,8 +15,6 @@ Ambil data | GET | /api/v1/domains/{domain}/datasets/{id}
 Ubah / hapus data | PUT / DELETE | /api/v1/domains/{domain}/datasets/{id}
 Profil terpadu (stitching) | GET | /api/v1/social-economy/datasets/{nik}
 
-
-&lt;!-- TODO: cocokkan path persis dengan contract_api.yaml --&gt;
 <h2>Parameter pada pengiriman data</h2>
 <ul>
 <li><strong><code>reference_date</code></strong>: tanggal rujukan kapan fenomena data dikumpulkan di lapangan.</li>
