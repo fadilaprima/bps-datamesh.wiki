@@ -23,8 +23,8 @@ Arsitektur | Microservices (Golang/GoFiber), Domain-Driven Design
 <h2>Aset Pendukung</h2>
 <ul>
 <li>Kode sumber: repositori utama (berisi kode backend, struktur database PostgreSQL, dan skrip deployment)</li>
-<li>Koleksi pengujian API (Postman): <code>Skripsi_DTSEN_Data_Mesh.json</code></li>
-<li>Kontrak API (OpenAPI): <code>contract_api.yaml</code></li>
+<li>Koleksi pengujian API (Postman): <code>[Tes Postman](https://drive.google.com/file/d/1zUlEW0QeigT1rPuEYflty_drYkCvnTNt/view?usp=drive_link)</code></li>
+<li>Kontrak API (OpenAPI): <code>[KontrakAPI](https://drive.google.com/file/d/168GjPOHvbwSzdcuhsqiHRYnPaZIgUWhD/view?usp=drive_link)</code></li>
 <li>Konfigurasi database: dibagikan terpisah oleh pengembang kepada administrator</li>
 </ul></body></html><!--EndFragment-->
 </body>
